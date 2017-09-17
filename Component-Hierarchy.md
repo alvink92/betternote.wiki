@@ -37,3 +37,20 @@
     * ```NewTagForm```
       * Route: ```/#/tags/new```
       * State: ```tags```
+
+## SlidingPanel
+* ```SlidingPanel```
+  * Components
+    * Placeholder
+
+## NotesIndexSidebar
+* ```NotesIndexSidebar```
+  * Components
+    * Placeholder
+
+## MainContent
+* ```MainContent```
+  * Components
+    * ```TextStyleEditorBar```
+    * ```Title``` + ```Body```
+      * State: ```user[:id]```, ```ui.currentNoteDisplay```
