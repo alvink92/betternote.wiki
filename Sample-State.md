@@ -1,5 +1,6 @@
 # Sample State
 
+```
 {
   entities: {
     notes: {
@@ -82,5 +83,13 @@
       "Note body can't be left blank"
     ],
     sessionErrors: ["Username/password is invalid!"]
+  },
+  session: {
+    currentUser: {
+      id: 1,
+      username: "notetaker23@gmail.com",
+      email: "notetaker23@gmail.com"
+    }
   }
-}
+};
+```
