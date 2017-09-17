@@ -1,19 +1,19 @@
-## Session/Account Creation Forms
+## Session/Account Creation
 
-### Signin
+### Signin Form
 
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/signin.png)
 
-### Signup
+### Signup Form
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/signup.png)
 
 
 # Notes
 
-### Notes Index Panel
+### Notes Index
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/notes-index.png)
 
-### New Page
+### New Note Form
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/new-note.png)
 
 
