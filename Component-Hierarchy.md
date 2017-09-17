@@ -1,7 +1,15 @@
 # React Component Hierarchy
 
+
+## Top Level Components
 * Root
   * App
     * Nav Bar 
-    * Notes List View
+    * Notes Index View
     * Switch - Tags Sliding Panel, Notebook Sliding Panel (Hidden)
+    * Main Content
+
+## Nav Bar
+
+
+## Notes
