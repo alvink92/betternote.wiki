@@ -4,12 +4,14 @@
 * Root
   * App
     * NavBarContainer
+      * Route: /#/
     * MainContentContainer
+      * Route: /#/
     * OverlayContainer
+      * Route: /#/:format/new
 
 ## NavBarContainer
 * NavBarContainer
-  * Icon
   * ButtonGroup
     * NewNoteButton
   * ButtonGroup
@@ -22,11 +24,15 @@
 ## MainContentContainer
 * MainContentContainer
   * SlidingPanelContainer
+    * Route(exact): /#/notebooks OR /#/tags
   * NotesIndexContainer
   * MainContentContainer
 
 ## OverlayContainer
-* OverlayContainer(hidden)
+* OverlayContainer
   * NewNoteForm
+    * Route: /#/notes/new
   * NewNotebookForm
+    * Route: /#/notebooks/new
   * NewTagForm
+    * Route: /#/tags/new
