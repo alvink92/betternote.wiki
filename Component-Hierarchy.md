@@ -12,7 +12,7 @@
 * ```NavBarContainer```
   * Components
     * ```ButtonGroup``` + ```NewNoteButton```
-    * ```ButtonGroup``` + ```NotesIndexButton``` & ```NotebooksIndexButton``` & ```TagsIndexButton```
+    * ```ButtonGroup``` + ```NotesIndexButton```, ```NotebooksIndexButton```, ```TagsIndexButton```
     * ```ButtonGroup``` + ```LogoutButton```
 
 ## MainContentContainer
