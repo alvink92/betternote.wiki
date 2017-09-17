@@ -10,13 +10,13 @@
 ## NavBarContainer
 * NavBarContainer
   * Icon
-  * ButtonGroup1
+  * ButtonGroup
     * NewNoteButton
-  * ButtonGroup2
+  * ButtonGroup
     * NotesIndexButton
     * NotebooksIndexButton
     * TagsIndexButton
-  * ButtonGroup3
+  * ButtonGroup
     * LogoutButton
 
 ## MainContentContainer
