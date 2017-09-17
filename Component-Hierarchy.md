@@ -6,7 +6,7 @@
   * App
     * NavBar 
     * NotesIndexPanel
-    * Switch - TagsIndexSlidingPanel, NotebookIndexSlidingPanel (Hidden)
+    * Switch - TagsIndexSlidingPanel, NotebooksIndexSlidingPanel (Hidden)
     * MainContent
 
 ## Nav Bar
