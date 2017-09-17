@@ -1,5 +1,5 @@
 # Sample State
-`
+
 entities: {
   notes: {
     1: {
@@ -81,4 +81,4 @@ errors: {
     "Note body can't be left blank"
   ],
   sessionErrors: ["Username/password is invalid!"]
-}`
+}
