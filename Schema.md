@@ -25,17 +25,21 @@ updated_at | datetime | not null
 # notebooks
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
-|  |  |  |
+| id | integer | primary key |
+| title | string | not null |
 
 # tags
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
-|  |  |  |
+| id | integer | primary key |
+| name | string | not null, unique |
 
 # taggings
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
-|  |  |  |
+| id | integer | primary key |
+| note_id | integer | indexed, foreign key |
+| tag_id | integer | indexed, foreign key |
 
 
 | column name   | data type     | details    |
