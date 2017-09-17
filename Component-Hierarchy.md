@@ -4,9 +4,7 @@
 * ```Root```
   * ```App```
     * ```NavBarContainer```
-      * Route: ```/#/```
     * ```MainContentContainer```
-      * Route: ```/#/```
     * ```OverlayContainer```
       * Route: ```/#/:format/new```
 
