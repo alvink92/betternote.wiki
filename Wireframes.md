@@ -1,6 +1,3 @@
-## Wireframes
-
-
 ## Session/Account Creation Forms
 
 ### Signin
