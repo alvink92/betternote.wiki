@@ -8,20 +8,19 @@
 | email | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
-|created_at | datetime | not null
-updated_at | datetime | not null
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 # notes
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
-|  |  |  |
 | id | integer | not null, primary key |
 | author_id | integer | not null, indexed, foreign key |
 | notebook_id | integer not null, indexed, foreign key |
 | title | string | not null |
 | body | text |  |
-|created_at | datetime | not null
-updated_at | datetime | not null
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 # notebooks
 | column name   | data type     | details    |
@@ -29,6 +28,8 @@ updated_at | datetime | not null
 | id | integer | primary key |
 | owner_id | integer | not null, foreign key|
 | title | string | not null |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 # tags
 | column name   | data type     | details    |
@@ -36,6 +37,8 @@ updated_at | datetime | not null
 | id | integer | primary key |
 | owner_id | integer | not null, foreign key|
 | name | string | not null, unique |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
 
 # taggings
 | column name   | data type     | details    |
@@ -43,3 +46,5 @@ updated_at | datetime | not null
 | id | integer | primary key |
 | note_id | integer | indexed, foreign key |
 | tag_id | integer | indexed, foreign key |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
