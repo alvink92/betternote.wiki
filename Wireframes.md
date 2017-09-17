@@ -15,3 +15,6 @@
 
 ### Index Page
 ![](https://github.com/alvink92/betternote/tree/master/docs/images/wireframes/notes-index.png)
+
+### New Page
+![](https://github.com/alvink92/betternote/tree/master/docs/images/wireframes/new-note.png)
