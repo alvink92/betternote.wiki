@@ -23,6 +23,7 @@
 |updated_at | datetime | not null |
 
 * ```author_id``` references user
+* ```notebook_id``` references notebook
 
 # notebooks
 | column name   | data type     | details    |
@@ -55,4 +56,6 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
-* index on [:note_id, :tag_id], unique: true
+* ```note_id``` references note
+* ```tag_id``` references tag
+* index on ```[:note_id, :tag_id], unique: true```
