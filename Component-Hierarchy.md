@@ -46,7 +46,10 @@
 ## NotesIndexSidebar
 * ```NotesIndexSidebar```
   * Components
-    * Placeholder
+    * ```NotesIndexingTypeTitle```
+      * Route: ```/#/:indexingType```
+    * ```NotesIndexedItems``` + ```NotesIndexedItem```
+      * State: ```notes```, ```ui.notesIndexDisplay```
 
 ## MainContent
 * ```MainContent```
