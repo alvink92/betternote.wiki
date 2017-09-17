@@ -43,8 +43,3 @@ updated_at | datetime | not null
 | id | integer | primary key |
 | note_id | integer | indexed, foreign key |
 | tag_id | integer | indexed, foreign key |
-
-
-| column name   | data type     | details    |
-| ------------- | ------------- | ---------- |
-|  |  |  |
