@@ -1,7 +1,7 @@
 # Wireframes
 
 
-## Session/Account Creation Forms
+# Session/Account Creation Forms
 
 ### Signin
 
@@ -11,7 +11,7 @@
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/signup.png)
 
 
-## Notes
+# Notes
 
 ### Index Page
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/notes-index.png)
