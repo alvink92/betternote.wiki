@@ -65,7 +65,6 @@
   ui: {
     currentNote: 1,
     notesDisplay: [1, 2],
-    autoSaving: true,
     mainContentFullscreen: false,
     slidingPanel: {
       notebooks: true,
