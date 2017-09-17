@@ -20,7 +20,6 @@
     * TagsIndexButton
   * ButtonGroup3
     * LogoutButton
-    * State: session
 
 ## NotesIndexPanel
 * NotesIndexPanel
