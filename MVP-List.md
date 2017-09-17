@@ -43,4 +43,4 @@ Betternote, an Evernote clone, is feature-rich note-taking application that allo
 * Reminders
 * Search
 * Auto save
-* Integrate mobile app using React Native
+* Mobile app integrationg using React Native
