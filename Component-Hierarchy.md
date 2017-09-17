@@ -5,7 +5,7 @@
   * App
     * NavBarContainer
     * MainContentContainer
-    * OverlayContainer(hidden)
+    * OverlayContainer
 
 ## NavBarContainer
 * NavBarContainer
@@ -21,7 +21,7 @@
 
 ## MainContentContainer
 * MainContentContainer
-  * SlidingPanelContainer(hidden)
+  * SlidingPanelContainer
   * NotesIndexContainer
   * MainContentContainer
 
