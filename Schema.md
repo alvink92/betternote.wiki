@@ -16,9 +16,10 @@ updated_at | datetime | not null
 | ------------- | ------------- | ---------- |
 |  |  |  |
 | id | integer | not null, primary key |
+| author_id | integer | not null, indexed, foreign key |
+| notebook_id | integer not null, indexed, foreign key |
 | title | string | not null |
 | body | string |  |
-| author_id | integer | not null, indexed, foreign key |
 |created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -26,6 +27,7 @@ updated_at | datetime | not null
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
+| owner_id | integer | not null, foreign key|
 | title | string | not null |
 
 # tags
