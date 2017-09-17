@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the betternote wiki!
 
-## Table of Contents
+# Table of Contents
 * Overview
 * Proposal
 
