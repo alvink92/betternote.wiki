@@ -1,6 +1,6 @@
 # Sample State
 
-> entities: {
+entities: {
   notes: {
     1: {
       id: 1,
