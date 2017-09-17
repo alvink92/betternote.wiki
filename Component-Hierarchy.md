@@ -6,7 +6,7 @@
     * ```NavBarContainer```
     * ```MainContentContainer```
     * ```OverlayContainer```
-      * Route: ```/#/:format/new```
+      * Route: ```/#/:type/new```
 
 ## NavBarContainer
 * ```NavBarContainer```
