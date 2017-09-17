@@ -23,7 +23,7 @@
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/notebooks-index.png)
 
 ### New Notebook Form
-![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/new-note.png)
+![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/new-notebook.png)
 
 
 ## Tags
