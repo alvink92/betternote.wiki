@@ -68,11 +68,6 @@
     slidingPanelDisplay: {
       notebooks: true,
       tags: false
-    },
-    overlayDisplay: {
-      newNote: false,
-      newNotebook: false,
-      newTag: false
     }
   },
   errors: {
