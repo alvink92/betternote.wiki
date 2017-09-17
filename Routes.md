@@ -33,17 +33,14 @@
 * ```GET api/tags/:id/notes``` - gets notes with tag of tag id
 
 # Frontend Routes
-* /login
-* /signup
-
-* /notes
-* /notes/new
-* /notes/:noteId
-
-* /notebooks
-* /notebooks/new
-* /notebooks/:notebookId/notes
-
-* /tags
-* /tags/new
-* /tags/:tagId/notes
+* /login - user login form
+* /signup - user account creation form
+* /notes - notes index
+* /notes/new - note creation form
+* /notes/:noteId - shows note by note id on main content view
+* /notebooks - unhides sliding notebooks index panel
+* /notebooks/new - notebook creation form
+* /notebooks/:notebookId/notes - notes index filtered by notebookId
+* /tags - unhides sliding tags index panel
+* /tags/new - tag creation form
+* /tags/:tagId/notes - notes index filtered by tagId
