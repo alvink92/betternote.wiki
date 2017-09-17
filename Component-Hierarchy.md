@@ -23,7 +23,7 @@
       * State: tags[:user_id], ui
   * ButtonGroup3
     * LogoutButton
-      State: session
+    * State: session
 
 ## NotesIndexPanel
 * NotesIndexPanel
