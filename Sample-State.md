@@ -64,11 +64,7 @@
   },
   ui: {
     currentNoteDisplay: 1,
-    notesDisplay: [1, 2],
-    slidingPanelDisplay: {
-      notebooks: true,
-      tags: false
-    }
+    notesDisplay: [1, 2]
   },
   errors: {
     general: [
