@@ -5,8 +5,8 @@
 * Root
   * App
     * NavBar 
-    * NotesIndexView
-    * Switch - TagsSlidingPanel, NotebookSlidingPanel (Hidden)
+    * NotesIndexPanel
+    * Switch - TagsIndexSlidingPanel, NotebookIndexSlidingPanel (Hidden)
     * MainContent
 
 ## Nav Bar
