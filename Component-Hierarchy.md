@@ -41,14 +41,19 @@
 ## SlidingPanel
 * ```SlidingPanel```
   * Components
-    * Placeholder
+    * ```NotebooksPanel```
+      * Route: ```/#/notebooks```
+      * State: ```notebooks```
+    * ```TagsPanel```
+      * Route: ```/#/tags```
+      * State: ```tags```
 
 ## NotesIndexSidebar
 * ```NotesIndexSidebar```
   * Components
     * ```NotesIndexingTypeTitle```
-      * Route: ```/#/:indexingType```
-    * ```NotesIndexedItems``` + ```NotesIndexedItem```
+      * Route: ```/#/:indexingType/:id/notes```
+    * ```NotesIndexedItems```
       * State: ```notes```, ```ui.notesIndexDisplay```
 
 ## MainContent
