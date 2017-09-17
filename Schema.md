@@ -16,7 +16,7 @@
 | ------------- | ------------- | ---------- |
 | id | integer | not null, primary key |
 | author_id | integer | not null, indexed, foreign key |
-| notebook_id | integer not null, indexed, foreign key |
+| notebook_id | integer | not null, indexed, foreign key |
 | title | string | not null |
 | body | text |  |
 |created_at | datetime | not null |
