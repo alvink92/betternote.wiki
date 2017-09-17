@@ -82,7 +82,7 @@
       "Note title can't be left blank",
       "Note body can't be left blank"
     ],
-    sessionErrors: ["Username/password is invalid!"]
+    session: ["Username/password is invalid!"]
   },
   session: {
     currentUser: {
