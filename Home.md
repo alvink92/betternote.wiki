@@ -1,3 +1,4 @@
+# Welcome
 Welcome to the betternote wiki!
 
 # Overview
