@@ -64,7 +64,7 @@
   },
   ui: {
     currentNoteDisplay: 1,
-    notesDisplay: [1, 2]
+    notesIndexDisplay: [1, 2]
   },
   errors: {
     general: [
