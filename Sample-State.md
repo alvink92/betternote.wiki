@@ -63,16 +63,16 @@
     }
   },
   ui: {
-    currentNote: 1,
+    currentNoteDisplay: 1,
     notesDisplay: [1, 2],
-    slidingPanel: {
+    slidingPanelDisplay: {
       notebooks: true,
       tags: false
     },
-    newForm: {
-      note: false,
-      notebook: false,
-      tag: false
+    overlayDisplay: {
+      newNote: false,
+      newNotebook: false,
+      newTag: false
     }
   },
   errors: {
