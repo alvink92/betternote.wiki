@@ -8,7 +8,7 @@
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/signup.png)
 
 
-# Notes
+## Notes
 
 ### Notes Index
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/notes-index.png)
