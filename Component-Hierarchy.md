@@ -10,14 +10,15 @@
 
 ## NavBarContainer
 * ```NavBarContainer```
-  * ```ButtonGroup```
-    * ```NewNoteButton```
-  * ```ButtonGroup```
-    * ```NotesIndexButton```
-    * ```NotebooksIndexButton```
-    * ```TagsIndexButton```
-  * ```ButtonGroup```
-    * ```LogoutButton```
+  * Components
+    * ```ButtonGroup```
+      * ```NewNoteButton```
+    * ```ButtonGroup```
+      * ```NotesIndexButton```
+      * ```NotebooksIndexButton```
+      * ```TagsIndexButton```
+    * ```ButtonGroup```
+      * ```LogoutButton```
 
 ## MainContentContainer
 * ```MainContentContainer```
