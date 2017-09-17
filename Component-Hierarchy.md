@@ -16,15 +16,28 @@
     * NewNoteButton
   * ButtonGroup2
     * NotesIndexButton
-      * State(default): notes[:user_id], ui
     * NotebooksIndexButton
-      * State: notebooks[:user_id], ui
     * TagsIndexButton
-      * State: tags[:user_id], ui
   * ButtonGroup3
     * LogoutButton
     * State: session
 
 ## NotesIndexPanel
 * NotesIndexPanel
-  * 
+  * Header
+  * NotesIndexContainer
+    * NoteIndexItems
+
+## SlidingPanel
+* SlidingPanel
+  * PanelHeader
+  * Searchbar
+  * PanelTypeIndexContainer
+    * PanelTypeIndexItems
+
+## MainContent
+* MainContent
+  * TextStyleEditorBar
+  * Content
+    * Header
+    * Body
