@@ -17,12 +17,13 @@
 
 ## MainContentContainer
 * ```MainContentContainer```
-  * ```SlidingPanel```
-    * Route(exact): ```/#/notebooks``` OR ```/#/tags```
-  * ```NotesIndexSidebar```
-    * State: ```ui.notesIndexDisplay```
-  * ```MainContent```
-    * State: ```ui.currentNoteDisplay```
+  * Components
+    * ```SlidingPanel```
+      * Route(exact): ```/#/notebooks``` OR ```/#/tags```
+    * ```NotesIndexSidebar```
+      * State: ```notes```, ```ui.notesIndexDisplay```
+    * ```MainContent```
+      * State: ```notes[:id]```, ```ui.currentNoteDisplay```
 
 ## OverlayContainer
 * ```OverlayContainer```
