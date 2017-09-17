@@ -11,9 +11,9 @@
 ## NavBarContainer
 * ```NavBarContainer```
   * Components
-    * ```ButtonGroup``` + ```NewNoteButton```
-    * ```ButtonGroup``` + ```NotesIndexButton```, ```NotebooksIndexButton```, ```TagsIndexButton```
-    * ```ButtonGroup``` + ```LogoutButton```
+    * ```ButtonGroup``` = ```NewNoteButton```
+    * ```ButtonGroup``` = ```NotesIndexButton```, ```NotebooksIndexButton```, ```TagsIndexButton```
+    * ```ButtonGroup``` = ```LogoutButton```
 
 ## MainContentContainer
 * ```MainContentContainer```
