@@ -15,9 +15,12 @@
   * ButtonGroup1
     * NewNoteButton
   * ButtonGroup2
-    * NotesIndexButton - default
+    * NotesIndexButton
+      * State(default): 
     * NotebooksIndexButton
+      * State:
     * TagsIndexButton
+      * State:
   * LogoutButton
     * LogoutMenu
 
