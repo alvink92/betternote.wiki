@@ -24,7 +24,9 @@
   * ```SlidingPanel```
     * Route(exact): ```/#/notebooks``` OR ```/#/tags```
   * ```NotesIndexSidebar```
+    * State: ```ui.notesIndexDisplay```
   * ```MainContent```
+    * State: ```ui.currentNoteDisplay```
 
 ## OverlayContainer
 * ```OverlayContainer```
