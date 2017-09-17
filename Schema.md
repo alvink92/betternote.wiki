@@ -32,7 +32,7 @@ updated_at | datetime | not null
 | ------------- | ------------- | ---------- |
 |  |  |  |
 
-
+# taggings
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 |  |  |  |
