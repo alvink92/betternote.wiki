@@ -34,6 +34,7 @@ updated_at | datetime | not null
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
+| owner_id | integer | not null, foreign key|
 | name | string | not null, unique |
 
 # taggings
