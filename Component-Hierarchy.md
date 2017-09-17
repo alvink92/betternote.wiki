@@ -21,10 +21,10 @@
 
 ## MainContentContainer
 * ```MainContentContainer```
-  * ```SlidingPanelContainer```
+  * ```SlidingPanel```
     * Route(exact): ```/#/notebooks``` OR ```/#/tags```
-  * ```NotesIndexContainer```
-  * ```MainContentContainer```
+  * ```NotesIndexSidebar```
+  * ```MainContent```
 
 ## OverlayContainer
 * ```OverlayContainer```
