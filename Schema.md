@@ -22,6 +22,8 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
+* ```author_id``` references user
+
 # notebooks
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
@@ -30,6 +32,8 @@
 | title | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+
+* ```owner_id``` references user
 
 # tags
 | column name   | data type     | details    |
@@ -40,6 +44,8 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
+* ```owner_id``` references user
+
 # taggings
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
@@ -48,3 +54,5 @@
 | tag_id | integer | indexed, foreign key |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+
+* index on [:note_id, :tag_id], unique: true
