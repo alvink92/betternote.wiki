@@ -10,7 +10,7 @@
 
 # Notes
 
-### Index Page
+### Notes Index Panel
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/notes-index.png)
 
 ### New Page
@@ -19,17 +19,17 @@
 
 ## Notebooks
 
-### Index Page
+### Notebooks Index Panel
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/notebooks-index.png)
 
-### New Page
+### New Notebook Form
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/new-note.png)
 
 
 ## Tags
 
-### Index Page
+### Tags Index Panel
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/tags-index.png)
 
-### New Page
+### New Tag Form
 ![](https://raw.githubusercontent.com/alvink92/betternote/master/docs/images/wireframes/new-tag.png)
