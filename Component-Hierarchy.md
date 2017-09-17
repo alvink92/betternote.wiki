@@ -21,7 +21,7 @@
       * State:
     * TagsIndexButton
       * State:
-  * LogoutButton
-    * LogoutMenu
+  * ButtonGroup3
+    * LogoutButton
 
 ## Notes
