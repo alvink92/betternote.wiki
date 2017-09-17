@@ -6,7 +6,7 @@
   * App
     * NavBar 
     * NotesIndexPanel
-    * Switch - TagsIndexSlidingPanel, NotebooksIndexSlidingPanel (Hidden)
+    * SlidingPanel(hidden)
     * MainContent
 
 ## Nav Bar
@@ -16,12 +16,15 @@
     * NewNoteButton
   * ButtonGroup2
     * NotesIndexButton
-      * State(default): 
+      * State(default): notes[:user_id], ui
     * NotebooksIndexButton
-      * State:
+      * State: notebooks[:user_id], ui
     * TagsIndexButton
-      * State:
+      * State: tags[:user_id], ui
   * ButtonGroup3
     * LogoutButton
+      State: session
 
-## Notes
+## NotesIndexPanel
+* NotesIndexPanel
+  * 
