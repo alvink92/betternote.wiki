@@ -22,7 +22,7 @@
 * ```PATCH api/notebooks/:id``` - updates notebook by notebook id
 * ```GET api/notebooks/:id``` - gets notebook by notebook id
 * ```DELETE api/notebooks/:id``` - deletes a notebook by notebook id
-* ```GET api/notebooks/:id/notes``` - gets notes that belong to notebook by notebook id
+* ```GET api/notebooks/:id/notes``` - gets ids of notes that belong to notebook with notebook id
 
 ### ```tags```
 * ```GET api/tags``` - get all current user's tags
@@ -30,7 +30,7 @@
 * ```PATCH api/tags/:id``` - updates tag by tag id
 * ```GET api/tags/:id``` - gets tag by tag id
 * ```DELETE api/tags/:id``` - deletes tag by tag id
-* ```GET api/tags/:id/notes``` - gets notes with tag of tag id
+* ```GET api/tags/:id/notes``` - gets ids of notes with tag with tag id
 
 # Frontend Routes
 * ```/login``` - user login form
