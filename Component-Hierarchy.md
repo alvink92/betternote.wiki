@@ -54,7 +54,7 @@
     * ```NotesIndexingTypeTitle```
       * Route: ```/#/:indexingType/:id/notes```
     * ```NotesIndexedItems```
-      * State: ```notes```, ```ui.notesIndexDisplay```
+      * State: ```notes```,```entities.notes```, ```ui.notesIndexDisplay```
 
 ## MainContent
 * ```MainContent```
