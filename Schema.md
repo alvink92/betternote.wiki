@@ -30,7 +30,7 @@
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
-| owner_id | integer | not null, foreign key|
+| owner_id | integer | indexed, not null, foreign key|
 | title | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
@@ -42,7 +42,7 @@
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
-| owner_id | integer | not null, foreign key|
+| owner_id | integer | indexed, not null, foreign key|
 | name | string | not null, unique |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
