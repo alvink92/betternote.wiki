@@ -42,13 +42,11 @@
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
-| note_id | integer | indexed, not null, foreign key|
 | name | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
 * ```note_id``` references note
-* index on ```[:note_id, :name], unique: true```
 
 # taggings
 | column name   | data type     | details    |
