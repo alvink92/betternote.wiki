@@ -63,14 +63,14 @@
     }
   },
   ui: {
-    currentNoteDisplay: 1,
-    notesIndexDisplay: [1, 2]
-  },
+    noteDisplay: 1,
+    notesIndexDisplay: [1, 2],
+    notesIndexBy: "TAG: OCTOPUS"
+  }, 
   errors: {
-    general: [
-      "Note title can't be left blank",
-      "Note body can't be left blank"
-    ],
+    notes: ["Note title can't be left blank", "Note body can't be left blank"],
+    notebooks: ["Notebook must contain a title"],
+    tags: ["Tags must not be null"],
     session: ["Username/password is invalid!"]
   },
   session: {
