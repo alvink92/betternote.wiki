@@ -63,9 +63,9 @@
     }
   },
   ui: {
-    noteDisplay: 1,
-    notesIndexDisplay: [1, 2],
-    notesIndexBy: "TAG: OCTOPUS"
+    noteDisplay: 1, # might not need
+    notesIndexDisplay: [1, 2], # might not need
+    notesIndexBy: "TAG: OCTOPUS" # might not need
   }, 
   errors: {
     notes: ["Note title can't be left blank", "Note body can't be left blank"],
