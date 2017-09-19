@@ -36,6 +36,7 @@
 |updated_at | datetime | not null |
 
 * ```owner_id``` references user
+* index on ```[:owner_id, :title], unique: true```
 
 # tags
 | column name   | data type     | details    |
