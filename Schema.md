@@ -43,11 +43,12 @@
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
 | owner_id | integer | indexed, not null, foreign key|
-| name | string | not null, unique |
+| name | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
 * ```owner_id``` references user
+* index on ```[:owner_id, :name], unique: true```
 
 # taggings
 | column name   | data type     | details    |
