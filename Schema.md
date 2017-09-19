@@ -42,13 +42,13 @@
 | column name   | data type     | details    |
 | ------------- | ------------- | ---------- |
 | id | integer | primary key |
-| owner_id | integer | indexed, not null, foreign key|
+| note_id | integer | indexed, not null, foreign key|
 | name | string | not null |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
-* ```owner_id``` references user
-* index on ```[:owner_id, :name], unique: true```
+* ```note_id``` references note
+* index on ```[:note_id, :name], unique: true```
 
 # taggings
 | column name   | data type     | details    |
