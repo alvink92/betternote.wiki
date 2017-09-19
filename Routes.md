@@ -4,6 +4,7 @@
 
 ### ```users```
 * ```POST /api/users``` - user signup
+// GET /api/users - get by session token?
 
 ### ```session```
 * ```POST /api/session``` - login user
@@ -11,7 +12,7 @@
 
 ### ```notes```
 * ```GET api/notes``` - gets all of current user's notes
-* ```POST api/notes``` - creates a new note
+* ```POST api/notebooks/:notebookId/notes``` - creates a new note under notebookId
 * ```PATCH api/notes/:id``` - updates note by note id
 * ```GET api/notes/:id``` - gets note by note id
 * ```DELETE api/notes/:id``` - deletes note by note id
