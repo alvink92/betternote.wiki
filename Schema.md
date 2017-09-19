@@ -24,6 +24,7 @@
 
 * ```author_id``` references user
 * ```notebook_id``` references notebook
+* index on ```[:notebook_id, :title], unique: true```
 
 # notebooks
 | column name   | data type     | details    |
