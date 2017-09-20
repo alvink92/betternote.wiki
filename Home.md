@@ -5,7 +5,7 @@ Betternote, an Evernote clone, is feature-rich note-taking application that allo
 
 # Proposal
 
-[Betternote Heroku]() (this link doesnt work yet)
+[Betternote Heroku](http://better-note.herokuapp.com/#/) (this link doesnt work yet)
 
 *  [MVP List](mvp-list) 
 *  [Schema](schema)
