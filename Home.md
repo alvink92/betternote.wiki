@@ -2,7 +2,7 @@
 
 # Proposal
 
-[Betternote Heroku](http://better-note.herokuapp.com/#/) (this link doesnt work yet)
+[Betternote Heroku](http://better-note.herokuapp.com/#/)
 
 *  [MVP List](mvp-list) 
 *  [Schema](schema)
